@@ -1,5 +1,5 @@
 Welcome to the near-lab wiki!
-'''
+'''bash
 Last login: Sat Nov 23 21:35:20 on ttys000
 (base) Chriss-MBP-3:~ chrisrafiaa$ ssh rafchr@ps395560.dreamhostps.com -p 8764
 rafchr@ps395560.dreamhostps.com's password: 
