@@ -7,9 +7,9 @@ First you need to start by converting all you DICOM files into MINC files. On th
 
 #### dcm2mnc.bash
 ```bash
-DICOM_directory="/data/near/chris/studies/cfowler_data/DICOM/DICOM_t2/WT*"
-MINC_directory="/data/near/chris/studies/cfowler_data/MINC/MINC_t2/WT*"
-scan_number="E3"
-exceptions="None" #example: "R44|R55"
+DICOM_directory = "/data/near/chris/studies/cfowler_data/DICOM/DICOM_t2/WT*"
+MINC_directory = "/data/near/chris/studies/cfowler_data/MINC/MINC_t2/WT*"
+scan_number = "E3"
+exceptions = "None" #example: "R44|R55"
 exceptions.txt
 ```
