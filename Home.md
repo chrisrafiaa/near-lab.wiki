@@ -1,8 +1,9 @@
-First you need to start by converting all you DICOM files into MINC files. On the CIC server, there are modules to load that will do this for you.
-```bash
-#this will load the two modules needed
-module load minc-toolkit minc-toolkits-extras
-```
+First you need to start by converting all you DICOM files into MINC files. On the CIC server, there are modules to load that will do this for you. The script I wrote *dcm2mnc.bash* helps achieve that, there are a few things that you need to change in this script:
+1. DICOM_directory --> points to directory where all the DICOM files are
+2. MINC_directory --> points to existing directory where you want to output the MINC files
+3. scan_number -> the correct general scan number (e.g. E3, E8, etc.)
+4. exceptions --> which rat scans to exclude because their scan to be used has a different general scan number
+5. exceptions.txt --> text file you make separately where you type in the full names of the MNC files that were excluded in exceptions (i.e. their correct scans to be used)
 
 ```bash
 #!/bin/bash
@@ -43,7 +44,7 @@ egrep -v ${exceptions} fileNames.txt > allNames.txt
 # exceptions (put in manually)
 
 # appending exception file names to overall list
-#cat exceptions.txt >> allNames.txt
+cat exceptions.txt >> allNames.txt
 
 # now, allNames.txt has all the file names we will be using
 
