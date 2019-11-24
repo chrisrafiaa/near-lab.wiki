@@ -1,3 +1,8 @@
+First you need to start by converting all you DICOM files into MINC files. On the CIC server, there are modules to load that will do this for you.
+```bash
+#this will load the two modules needed
+module load minc-toolkit minc-toolkits-extras
+```
 
 ```bash
 #!/bin/bash
