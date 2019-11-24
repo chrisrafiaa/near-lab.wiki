@@ -13,7 +13,7 @@ scan_number = "E3"
 exceptions = "None" #example: "R44|R55"
 exceptions.txt
 ```
-After all the files are converted into minc files, its time to preprocess them with a fun little script from the CoBrA lab. First you will add this script *rat-preprocessing-v3.sh* into all the minc directories that you wish to preprocess. Then change one variable in the bashscript *rat-preproc*: "MINC_directory" pointing to the directory you wish to preprocess and then run it. This will run the process on the cluster of computers at the CIC, so wait around 10 minutes before you expect to see anything in the "preprocessed_minc" folder that will be created by the above script. a "logs" folder will be made in those directories that has a step by step breakdown of the process after it terminates, you can check there for errors.
+After all the files are converted into minc files, its time to preprocess them with a fun little script from the CoBrA lab. First you will add the script **rat-preprocessing-v3.sh** into all the minc directories that you wish to preprocess. Then change one variable in the bashscript *rat-preproc*: "MINC_directory" pointing to the directory you wish to preprocess and then run it. This will run the process on the cluster of computers at the CIC, so wait around 10 minutes before you expect to see anything in the "preprocessed_minc" folder that will be created by the above script. a "logs" folder will be made in those directories that has a step by step breakdown of the process after it terminates, you can check there for errors.
 
 A good idea would be to move all the unprocessed mincs into a directory, like this, for example:
 ```bash
