@@ -1,4 +1,4 @@
 Welcome to the near-lab wiki!
-'''bash
+```bash
 for i in
-'''
+```
