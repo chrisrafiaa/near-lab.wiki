@@ -1,3 +1,5 @@
+
+```bash
 #!/bin/bash
 
 # bash script to make it easier to convert files from
@@ -47,3 +49,5 @@ dcm2mnc -dname '' --verbose ${DICOM_directory}/${line} $MINC_directory
 done < allNames.txt
 
 rm allNames.txt
+
+```
