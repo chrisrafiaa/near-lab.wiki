@@ -1,6 +1,6 @@
 For more general instructions about each, refer to these wiki pages from the CoBrA lab.
-* DICOM to MINC: https://github.com/CobraLab/documentation/wiki/Mouse-DICOM-to-MINC-Conversion
-* pre-processing: https://github.com/CobraLab/documentation/wiki/Preprocess-Rat-brains
+* **DICOM to MINC:** https://github.com/CobraLab/documentation/wiki/Mouse-DICOM-to-MINC-Conversion
+* **pre-processing:** https://github.com/CobraLab/documentation/wiki/Preprocess-Rat-brains
 
 First you need to start by converting all you DICOM files into MINC files. On the CIC server, there are modules to load that will do this for you. The script I wrote **dcm2mnc.bash** helps achieve that, there are a few things that you need to change in this script:
 1. DICOM_directory &rarr; points to directory where all the DICOM files are
