@@ -1,3 +1,4 @@
+IMPORTANT NOTE: twolevel_dbm should be run inside a [tmux](https://askubuntu.com/questions/8653/how-to-keep-processes-running-after-ending-ssh-session) session to avoid interruptions.
 [twolevel_ants_dbm](https://github.com/CoBrALab/twolevel_ants_dbm) is a python pipeline written by the cobra lab for statistical analysis of deformation based morphometry outputs.
 
 To run this pipeline, a CSV file needs to be made with absolute paths of the NIFTI files. 
